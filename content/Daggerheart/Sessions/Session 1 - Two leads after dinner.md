@@ -1,20 +1,20 @@
 # Session 1 — Two leads after dinner
 
-Two days after the storm, the party met for Sunday dinner and poker on the roof of the House of Light and Secrets. The conversation set up two errands for the week. One group went to the Forge Ascendancy with a box of stolen tools. The other followed Flink back to the catacombs beneath the hilltop temple.
+Two days after the storm, the party met for Sunday dinner and poker on the roof of the [[Daggerheart/Locations/House of Light and Secrets|House of Light and Secrets]]. The conversation set up two errands for the week. One group went to the [[Daggerheart/Factions/Forge Ascendancy|Forge Ascendancy]] with a box of stolen tools. The other followed [[Daggerheart/Player Characters/Flink Cinder|Flink]] back to the [[Daggerheart/Locations/Catacombs beneath the hilltop temple|catacombs beneath the hilltop temple]].
 
 ## Sunday at the Dipsticks’
 
-Sylyana helped a bruised and bloodied Yanto Lysandros through the shop door. Reubol's mother cleaned his wounds and sent everyone up to eat. At the table, Yanto said his creditors had sent him to investigate false debt tokens. He'd fought a man in a nearby paint shop, handed him over to the City Watch, and kept the box of tools and a counterfeit token. He said the job had nearly settled his debt. Vale offered to introduce him to Orun Vale at the Forge, and Reubol agreed to go along.
+[[Daggerheart/Player Characters/Sylyana|Sylyana]] helped a bruised and bloodied [[Daggerheart/Player Characters/Yanto Lysandros|Yanto Lysandros]] through the shop door. [[Daggerheart/Player Characters/Reubol Dipstick|Reubol]]'s mother cleaned his wounds and sent everyone up to eat. At the table, Yanto said his creditors had sent him to investigate false [[Daggerheart/Items/Debt tokens|debt tokens]]. He'd fought a man in a nearby paint shop, handed him over to the City Watch, and kept the box of tools and a counterfeit token. He said the job had nearly settled his debt. [[Daggerheart/Player Characters/Vale|Vale]] offered to introduce him to [[Daggerheart/NPCs/Orun Vale|Orun Vale]] at the Forge, and Reubol agreed to go along.
 
-Flink told Zolaal about the attempted parcel theft and what he had seen at the catacomb gate in [[Daggerheart/Sessions/Session 0 - A delivery in the storm|Session 0]]. The Watch had referred him to the Keepers of the Veil, so he asked Zolaal to accompany him. Sylyana offered to join them once her volunteers could take over at the menagerie.
+Flink told [[Daggerheart/Player Characters/Zolaal|Zolaal]] about the attempted parcel theft and what he had seen at the catacomb gate in [[Daggerheart/Sessions/Session 0 - A delivery in the storm|Session 0]]. The Watch had referred him to the [[Daggerheart/Factions/Keepers of the Veil|Keepers of the Veil]], so he asked Zolaal to accompany him. Sylyana offered to join them once her volunteers could take over at the menagerie.
 
-Zolaal gave Sylyana a tether talisman shaped like Tuli. Sylyana said she'd recently recovered a magical cat from people trying to sell it illegally, returned it to its owner, and put the reward toward repairs and supplies for the menagerie. With winter coming, Zolaal offered to ask about shelter space. After dinner the party took a long rest and helped patch Yanto up and repair his armor. Flink used some of the downtime to work on his network.
+Zolaal gave Sylyana a [[Daggerheart/Items/Tether talisman|tether talisman]] shaped like Tuli. Sylyana said she'd recently recovered a magical cat from people trying to sell it illegally, returned it to its owner, and put the reward toward repairs and supplies for the menagerie. With winter coming, Zolaal offered to ask about shelter space. After dinner the party took a long rest and helped patch Yanto up and repair his armor. Flink used some of the downtime to work on [[Daggerheart/Reference Notes/Flink's Web|his network]].
 
 ## The stolen tools
 
 Vale took Yanto and Reubol through the Forge workshop to Orun's office. Orun recognized the tools as Forge property stolen about three weeks earlier. Yanto named Nestor as the man he'd caught making counterfeits and said he didn't know how Nestor got them. Orun had the box secured in storage and paid Yanto **one handful of gold**. Yanto left a calling card in case the Forge ever needed something recovered or sold.
 
-Orun handed Vale another job. Boards the Forge had laid at a dockside warehouse about five years ago were already creaking and rotting. He expected them to last at least ten years and asked Vale to find out what was damaging them and what needed repair. The three set out for the warehouse, intending to report back the next day.
+Orun handed Vale another job. Boards the Forge had laid at a [[Daggerheart/Locations/Dockside warehouse|dockside warehouse]] about five years ago were already creaking and rotting. He expected them to last at least ten years and asked Vale to find out what was damaging them and what needed repair. The three set out for the warehouse, intending to report back the next day.
 
 ## Voices beneath the temple
 
@@ -36,4 +36,4 @@ A geyser of sewage burst through the floor and a water elemental rose out of it.
 
 The two groups exchange accounts of what happened next in [[Daggerheart/Sessions/Session 2 - The seal of Hades|Session 2]].
 
-[[index|Campaign index]]
+[[Daggerheart/Campaign|Campaign index]]
