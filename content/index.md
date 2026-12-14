@@ -4,7 +4,12 @@ title: Vedrheim
 
 Fifteen years after the gods vanished, Vedrheim still stands at the heart of the empire.
 
+## Campaign guide
+
 - [[References/Vedrheim Player Setting Primer|Vedrheim: The Godless City]]
+
+## Session recaps
+
 - [[Daggerheart/Sessions/Session 12 - A rite and a shipment|Session 12 — A rite and a shipment]]
 - [[Daggerheart/Sessions/Session 11 - The midnight transfer|Session 11 — The midnight transfer]]
 - [[Daggerheart/Sessions/Session 10 - A warning from the Keepers|Session 10 — A warning from the Keepers]]
