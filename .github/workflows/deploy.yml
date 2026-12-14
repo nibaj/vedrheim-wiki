@@ -1,0 +1,41 @@
+name: Deploy Vedrheim wiki to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+    paths: [content/**]
+  workflow_dispatch:
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    permissions:
+      contents: read
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: quartz-community/action@5a79ed0f6438425b136d756544bee8fc106fb564 # v1
+        with:
+          quartz-version: 5.5.0
+          configuration: |
+            configuration:
+              pageTitle: Vedrheim
+
+  deploy:
+    needs: build
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5
